@@ -12,7 +12,7 @@
 
 **Browse the fleet 🚗 Book your ride 📅 Pay online 💳 Manage it all from one admin panel 🛠️**
 
-[✨ Features](#-features) • [📸 Preview](#-preview) • [🚀 Quick Start](#-quick-start-in-2-minutes) • [📖 Full Setup](#-full-setup-guide) • [🗄️ Database](#-database) • [🛠️ Troubleshooting](#️-troubleshooting) • [👩‍💻 Team](#-meet-the-team)
+[✨ Features](#-features) • [🚗 Fleet](#-the-fleet) • [🚀 Quick Start](#-quick-start-in-2-minutes) • [📖 Full Setup](#-full-setup-guide) • [🗄️ Database](#-database) • [🛠️ Troubleshooting](#️-troubleshooting) • [👩‍💻 Team](#-meet-the-team)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0b,50:ff6600,100:0b0b0b&height=4" width="100%"/>
 
@@ -26,14 +26,65 @@ The whole UI follows one bold identity: **fiery orange on deep black**, clean ca
 
 <br/>
 
-## 📸 Preview
+## 🚗 The Fleet
 
 <div align="center">
 
-| | |
-|:---:|:---:|
-| <img src="images/Used-2022-BMW-M5-Competition-1731104154.jpg" width="100%"/><br/>**BMW M5 Competition** | <img src="images/RR_Cullinan_2020.jpg" width="100%"/><br/>**Rolls-Royce Cullinan** |
-| <img src="images/2023-Honda-Civic-Type-R-debut-21-1200x628-1.jpg" width="100%"/><br/>**Honda Civic** | <img src="images/New-Toyota-Corolla-Altis-Launcehd.jpg" width="100%"/><br/>**Toyota Altis** |
+<table>
+<tr>
+<td align="center" width="33%">
+
+<img src="docs/bmw-m5.jpg" width="100%" alt="BMW M5 Competition"/><br/><b>BMW M5 Competition</b><br/><sub>Sport · Luxury</sub>
+
+</td>
+<td align="center" width="33%">
+
+<img src="docs/rolls-royce-cullinan.jpg" width="100%" alt="Rolls-Royce Cullinan"/><br/><b>Rolls-Royce Cullinan</b><br/><sub>Ultimate luxury SUV</sub>
+
+</td>
+<td align="center" width="33%">
+
+<img src="docs/audi-r8-gt.jpg" width="100%" alt="Audi R8 GT"/><br/><b>Audi R8 GT</b><br/><sub>Supercar</sub>
+
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+
+<img src="docs/honda-civic.jpg" width="100%" alt="Honda Civic"/><br/><b>Honda Civic</b><br/><sub>Sporty sedan</sub>
+
+</td>
+<td align="center" width="33%">
+
+<img src="docs/toyota-altis.jpg" width="100%" alt="Toyota Corolla Altis"/><br/><b>Toyota Corolla Altis</b><br/><sub>Comfort · Reliable</sub>
+
+</td>
+<td align="center" width="33%">
+
+<img src="docs/toyota-fortuner.jpg" width="100%" alt="Toyota Fortuner"/><br/><b>Toyota Fortuner</b><br/><sub>Family SUV</sub>
+
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+
+<img src="docs/kia-sportage.jpg" width="100%" alt="Kia Sportage"/><br/><b>Kia Sportage</b><br/><sub>Crossover</sub>
+
+</td>
+<td align="center" width="33%">
+
+<img src="docs/toyota-corolla.jpg" width="100%" alt="Toyota Corolla"/><br/><b>Toyota Corolla</b><br/><sub>Everyday ride</sub>
+
+</td>
+<td align="center" width="33%">
+
+<img src="docs/suzuki-cultus.jpg" width="100%" alt="Suzuki Cultus"/><br/><b>Suzuki Cultus</b><br/><sub>Budget friendly</sub>
+
+</td>
+</tr>
+</table>
+
+*Add, edit or remove cars anytime from the admin panel.* 🛠️
 
 </div>
 
@@ -318,7 +369,8 @@ elite_journey_rides/
 ├── ⚙️ get_bookings / get_payments / get_history .php
 │
 ├── 🗄️ database.sql                ← import this
-└── 🖼️ images/ (uploads/ for admin car photos)
+├── 🖼️ images/ (uploads/ for admin car photos)
+└── 📸 docs/                       ← README car photos
 ```
 
 <br/>
